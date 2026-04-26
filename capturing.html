@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <style>
+        #aid{
+            margin: 0 auto;
+            width:50% ;
+            height: 10rem;
+            background-color: blueviolet;
+            text-align: center;
+        }
+        #bid{
+            margin: 0 auto;
+            width: 50%;
+            height: 70%;
+            background-color: bisque;
+        }
+        #cid{
+            margin: 0 auto;
+            width:80%;
+            height:80vh ;
+            background-color: aquamarine;
+        }
+        #btnid{
+            height: 50px;
+        }
+    </style>
+</head>
+   
+<body>
+ 
+    <div id="cid"> 
+        <div id="bid">
+            <div id="aid">
+                <button id="btnid">click</button>
+            </div>
+        </div>
+    </div>
+    <script>
+
+        let button =document.getElementById("btnid");
+        button.addEventListener("click",()=>{
+           console.log("welcome one");
+        },true)
+
+        let a=document.getElementById("aid");
+        a.addEventListener("click",()=>{
+            console.log("welcome two") ;
+        },true)
+
+
+         let b=document.getElementById("bid");
+         b.addEventListener("click",()=>{
+            console.log("welcome three");
+        },true)
+
+         let c=document.getElementById("cid");
+         c.addEventListener("click",()=>{
+            console.log("welcome four");
+        },true)
+
+    </script>
+
+</body>
+
+</html>

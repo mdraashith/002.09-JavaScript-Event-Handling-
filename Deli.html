@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+    </style>
+</head>
+
+<body>
+    <menu id="parentList">
+        <a>Home</a>
+        <a>About</a>
+        <a>Cantact</a>
+        <a>Register</a>
+    </menu>
+
+    <script>
+        document.querySelector('#parentList').addEventListener('click', function (e) {
+            if (e.target.tagName === 'A') {
+                if(e.target.innerText =="Home"){
+                    console.log("Home page viewed");
+                    
+                }else if(e.target.innerText =="About"){
+                    console.log("About page viewed");
+                    
+                }else if(e.target.innerText =="Cantact"){
+                    console.log("Cantact page viewed");
+                    
+                }else if(e.target.innerText =="Register"){
+                    console.log("Register page viewed");
+                    
+                }  
+            }
+        });
+    </script>
+</body>
+</html>
